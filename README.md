@@ -72,7 +72,7 @@ Cross-asset market data APIs covering US equities, forex, cryptocurrency, DeFi/o
 
 Everything profiled for SiftingIO is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/siftingio/](https://apis.io/providers/siftingio/)** — or go straight to one of the APIs or properties below.
 
-### APIs (13)
+### APIs (14)
 
 - [SiftingIO Live Stream](https://apis.io/apis/siftingio/siftingio-live-stream/) — WebSocket streaming API for live market data, described by an AsyncAPI 3.0 contract. Also offers a documented FIX API.
 - [SiftingIO MCP Server](https://apis.io/apis/siftingio/siftingio-mcp-server/) — LOCALLY-RUN MCP server, not a hosted endpoint. The client launches it (`npx -y siftingio-mcp`, or the Python package) and it runs on the user's own machine,…
@@ -86,6 +86,7 @@ Everything profiled for SiftingIO is published on APIs.io rather than in this re
 - [SiftingIO Markets API](https://apis.io/apis/siftingio/siftingio-markets-api/) — Market catalog, status, hours, and holiday calendars.
 - [SiftingIO Signals API](https://apis.io/apis/siftingio/siftingio-signals-api/) — Technical-analysis signals (live and historical) across stocks, forex, crypto, and commodities.
 - [SiftingIO Stocks API](https://apis.io/apis/siftingio/siftingio-stocks-api/) — US-equity fundamentals (SEC) and historical bars.
+- [SiftingIO Symbols API](https://apis.io/apis/siftingio/siftingio-symbols-api/) — Instrument catalog, search and reference metadata across asset classes.
 - [SiftingIO Economic Calendar API](https://apis.io/apis/siftingio/siftingio-economic-calendar-api/) — US macro economic events.
 
 ### Published properties
@@ -115,42 +116,100 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Siftingio Agentic Access](https://apis.io/agentic-access/siftingio/siftingio-agentic-access/)
+- [SiftingIO Agentic Access](https://apis.io/agentic-access/siftingio/siftingio-agentic-access/)
 
-#### Overlays (11)
+#### JSON Schema (23)
+
+The data models the API reads and writes.
+
+- [BarsResponse](https://apis.io/schemas/siftingio/siftingio-bars-response/)
+- [CompanyProfile](https://apis.io/schemas/siftingio/siftingio-company-profile/)
+- [ConvertResult](https://apis.io/schemas/siftingio/siftingio-convert-result/)
+- [EconomicCalendarResponse](https://apis.io/schemas/siftingio/siftingio-economic-calendar-response/)
+- [FilingSectionDetail](https://apis.io/schemas/siftingio/siftingio-filing-section-detail/)
+- [FilingSections](https://apis.io/schemas/siftingio/siftingio-filing-sections/)
+- [FinancialConcept](https://apis.io/schemas/siftingio/siftingio-financial-concept/)
+- [Holdings](https://apis.io/schemas/siftingio/siftingio-holdings/)
+- [LastClose](https://apis.io/schemas/siftingio/siftingio-last-close/)
+- [LastQuote](https://apis.io/schemas/siftingio/siftingio-last-quote/)
+- [LastTrade](https://apis.io/schemas/siftingio/siftingio-last-trade/)
+- [LastTVL](https://apis.io/schemas/siftingio/siftingio-last-tvl/)
+- [LiveSignalResponse](https://apis.io/schemas/siftingio/siftingio-live-signal-response/)
+- [MarketCalendarResponse](https://apis.io/schemas/siftingio/siftingio-market-calendar-response/)
+- [MarketHoursResponse](https://apis.io/schemas/siftingio/siftingio-market-hours-response/)
+- [MarketStatusResponse](https://apis.io/schemas/siftingio/siftingio-market-status-response/)
+- [MarketsListResponse](https://apis.io/schemas/siftingio/siftingio-markets-list-response/)
+- [MarketsStatusAllResponse](https://apis.io/schemas/siftingio/siftingio-markets-status-all-response/)
+- [RiskFactorsDiff](https://apis.io/schemas/siftingio/siftingio-risk-factors-diff/)
+- [ScreenerResult](https://apis.io/schemas/siftingio/siftingio-screener-result/)
+- [SignalHistoryResponse](https://apis.io/schemas/siftingio/siftingio-signal-history-response/)
+- [SnapshotResponse](https://apis.io/schemas/siftingio/siftingio-snapshot-response/)
+- [WalletPortfolio](https://apis.io/schemas/siftingio/siftingio-wallet-portfolio/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Siftingio Context](https://apis.io/jsonld/siftingio/siftingio-context/)
+
+#### Overlays (22)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Siftingio Commodities Overlay](https://apis.io/overlays/siftingio/siftingio-commodities-overlay/)
-- [Siftingio Convert Overlay](https://apis.io/overlays/siftingio/siftingio-convert-overlay/)
-- [Siftingio Crypto Overlay](https://apis.io/overlays/siftingio/siftingio-crypto-overlay/)
-- [Siftingio Dex Overlay](https://apis.io/overlays/siftingio/siftingio-dex-overlay/)
-- [Siftingio Economiccalendar Overlay](https://apis.io/overlays/siftingio/siftingio-economiccalendar-overlay/)
-- [Siftingio Filers Overlay](https://apis.io/overlays/siftingio/siftingio-filers-overlay/)
-- [Siftingio Forex Overlay](https://apis.io/overlays/siftingio/siftingio-forex-overlay/)
-- [Siftingio Live Overlay](https://apis.io/overlays/siftingio/siftingio-live-overlay/)
-- [Siftingio Markets Overlay](https://apis.io/overlays/siftingio/siftingio-markets-overlay/)
-- [Siftingio Signals Overlay](https://apis.io/overlays/siftingio/siftingio-signals-overlay/)
-- [Siftingio Stocks Overlay](https://apis.io/overlays/siftingio/siftingio-stocks-overlay/)
+- [SiftingIO Commodities Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-commodities-api-phrasing-overlay/)
+- [SiftingIO Commodities Overlay](https://apis.io/overlays/siftingio/siftingio-commodities-overlay/)
+- [SiftingIO Convert Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-convert-api-phrasing-overlay/)
+- [SiftingIO Convert Overlay](https://apis.io/overlays/siftingio/siftingio-convert-overlay/)
+- [SiftingIO Crypto Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-crypto-api-phrasing-overlay/)
+- [SiftingIO Crypto Overlay](https://apis.io/overlays/siftingio/siftingio-crypto-overlay/)
+- [SiftingIO Dex Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-dex-api-phrasing-overlay/)
+- [SiftingIO Dex Overlay](https://apis.io/overlays/siftingio/siftingio-dex-overlay/)
+- [SiftingIO Economic Calendar Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-economic-calendar-api-phrasing-overlay/)
+- [SiftingIO Economiccalendar Overlay](https://apis.io/overlays/siftingio/siftingio-economiccalendar-overlay/)
+- [SiftingIO Filers Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-filers-api-phrasing-overlay/)
+- [SiftingIO Filers Overlay](https://apis.io/overlays/siftingio/siftingio-filers-overlay/)
+- [SiftingIO Forex Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-forex-api-phrasing-overlay/)
+- [SiftingIO Forex Overlay](https://apis.io/overlays/siftingio/siftingio-forex-overlay/)
+- [SiftingIO Live Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-live-api-phrasing-overlay/)
+- [SiftingIO Live Overlay](https://apis.io/overlays/siftingio/siftingio-live-overlay/)
+- [SiftingIO Markets Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-markets-api-phrasing-overlay/)
+- [SiftingIO Markets Overlay](https://apis.io/overlays/siftingio/siftingio-markets-overlay/)
+- [SiftingIO Signals Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-signals-api-phrasing-overlay/)
+- [SiftingIO Signals Overlay](https://apis.io/overlays/siftingio/siftingio-signals-overlay/)
+- [SiftingIO Stocks Api Phrasing Overlay](https://apis.io/overlays/siftingio/siftingio-stocks-api-phrasing-overlay/)
+- [SiftingIO Stocks Overlay](https://apis.io/overlays/siftingio/siftingio-stocks-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SiftingIO API Rules](https://apis.io/rules/siftingio/siftingio-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Siftingio Authentication](https://apis.io/security/siftingio/siftingio-authentication/)
-- [Siftingio Domain Security](https://apis.io/security/siftingio/siftingio-domain-security/)
+- [SiftingIO Authentication](https://apis.io/security/siftingio/siftingio-authentication/)
+- [SiftingIO Domain Security](https://apis.io/security/siftingio/siftingio-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Siftingio Plans Pricing](https://apis.io/plans/siftingio/siftingio-plans-pricing/)
+- [SiftingIO Plans Pricing](https://apis.io/plans/siftingio/siftingio-plans-pricing/)
+- [SiftingIO Price Estimates](https://apis.io/plans/siftingio/siftingio-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Siftingio Rate Limits](https://apis.io/rate-limits/siftingio/siftingio-rate-limits/)
+- [SiftingIO Rate Limits](https://apis.io/rate-limits/siftingio/siftingio-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [SiftingIO Finops](https://apis.io/finops/siftingio/siftingio-finops/)
 
 ## Where to find this API
 
