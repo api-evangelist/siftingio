@@ -231,18 +231,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.1** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 66.5** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 63.3 |
-| Contract quality | 54.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 57.9 |
+| Contract quality | 63.8 |
+| Contract governance | 18.2 |
+| Operational transparency | 64.3 |
 | Developer ergonomics | 83.3 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 43.2** — agent-native
+**Agent readiness 45.3** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -252,10 +252,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | verified |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -267,8 +267,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 28.7** — Securities & Market Data
+**Regulatory alignment 23.1** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/siftingio/](https://apis.io/providers/siftingio/).
 
